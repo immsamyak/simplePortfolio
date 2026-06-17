@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samyak - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">Samyak</a>
+            <span class="menu-icon" onclick="toggleMenu()">&#9776;</span>
+            <ul id="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="hero" class="hero">
+            <h1>Hello, I'm Samyak</h1>
+            <p>Full-Stack Developer building modern web systems and mobile apps.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <article>
+                <p>I am a dedicated web developer with 3+ years of expertise in front-end and back-end technologies. I specialize in building cross-platform mobile apps, enterprise SaaS, and modern web systems.</p>
+                <p>My goal is to deliver scalable digital solutions from concept to deployment. I ensure all projects are built with clean code and great user experiences.</p>
+            </article>
+        </section>
+
+        <section id="skills">
+            <h2>Technologies I Work With</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Technologies</th>
+                        <th>Experience Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mobile App Development</td>
+                        <td>Flutter, Dart, Firebase</td>
+                        <td>Advanced</td>
+                    </tr>
+                    <tr>
+                        <td>Full-Stack Web</td>
+                        <td>Laravel, MERN Stack (React, Node.js)</td>
+                        <td>Advanced</td>
+                    </tr>
+                    <tr>
+                        <td>Database</td>
+                        <td>MySQL, MongoDB</td>
+                        <td>Intermediate</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="project-list">
+                <article class="project-card">
+                    <h3><i class="fa-solid fa-car"></i> Khari Ride</h3>
+                    <p>Taxi-driving app for real-time ride booking and management.</p>
+                    <p><strong>Tech:</strong> Flutter, Firebase, Dart</p>
+                </article>
+
+                <article class="project-card">
+                    <h3><i class="fa-solid fa-beer-mug-empty"></i> PubFlow SaaS</h3>
+                    <p>Financial management software for pubs and hotels with POS integration.</p>
+                    <p><strong>Tech:</strong> Laravel, Vue.js, MySQL</p>
+                </article>
+
+                <article class="project-card">
+                    <h3><i class="fa-solid fa-graduation-cap"></i> Mero Learning LMS</h3>
+                    <p>eLearning platform for online courses with instructor monetization.</p>
+                    <p><strong>Tech:</strong> Flutter, Laravel, Firebase</p>
+                </article>
+                
+                <article class="project-card">
+                    <h3><i class="fa-solid fa-users"></i> ISCILLA</h3>
+                    <p>Multi-professional networking platform for startup founders.</p>
+                    <p><strong>Tech:</strong> MERN Stack</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>Ready to build something? Send me a message below.</p>
+            <br>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service Required:</label>
+                    <select id="service" name="service">
+                        <option value="mobile">Mobile App Development</option>
+                        <option value="web">Full-Stack Web Development</option>
+                        <option value="saas">SaaS Development</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Samyak Chaudhary. All rights reserved.</p>
+        <p style="margin-top: 15px;">
+            <a href="mailto:samyakchy1@gmail.com" style="color: white; margin: 0 10px; text-decoration: none;">
+                <i class="fa-solid fa-envelope"></i> Email
+            </a>
+            <a href="https://www.linkedin.com/in/samyakchy/" target="_blank" style="color: white; margin: 0 10px; text-decoration: none;">
+                <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://github.com/immsamyak" target="_blank" style="color: white; margin: 0 10px; text-decoration: none;">
+                <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            <a href="https://www.upwork.com/freelancers/~017010af70d435bc3f" target="_blank" style="color: white; margin: 0 10px; text-decoration: none;">
+                <i class="fa-brands fa-upwork"></i> Upwork
+            </a>
+            <a href="https://www.fiverr.com/alvysamy/" target="_blank" style="color: white; margin: 0 10px; text-decoration: none;">
+                <i class="fa-solid fa-briefcase"></i> Fiverr
+            </a>
+        </p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("nav-links");
+            if (menu.className === "") {
+                menu.className = "active";
+            } else {
+                menu.className = "";
+            }
+        }
+    </script>
+</body>
+</html>
